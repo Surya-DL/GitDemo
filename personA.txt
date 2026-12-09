@@ -1,10 +1,10 @@
 line A
 line B
-line c master
-line d master
+line c master1
+line d master1
 
 
 
-testing line in personA master
-testing line2 in personA master
+testing line in personA master1
+testing line2 in personA master1
 testing line3 in personA
